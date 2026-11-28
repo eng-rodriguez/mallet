@@ -1,5 +1,9 @@
 # Local evaluation evidence
 
+## Follow-up Claude Code smoke report
+
+The user shared a Claude Code reply reporting four passing tests from `tests.test_service` on an already-correct discount implementation. Claude reported no edits, an earlier test discovery error, and no Git repository. The prepared pilot has a Git repository, uses `check.py`, and still has the original discount bug. This report establishes a user-observed test run in a different folder. Pilot discovery, client surface/version and task behavior remain unverified.
+
 ## November 28, 2026
 
 Run from the Mallet working tree based on `08007cc`. The checks below used disposable Git projects and synthetic evidence. The fixture changes were applied directly in the current implementation session. No separate provider model turn or legacy baseline session was run.

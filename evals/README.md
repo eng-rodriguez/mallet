@@ -1,5 +1,7 @@
 # Mallet evaluations
 
+Use Mallet in VS Code for everyday work and record issues encountered there. The fixtures below are available for targeted validation when needed. Desktop smoke tests are deferred.
+
 The grader prepares disposable Git fixtures and checks selected outcomes. Some fixtures execute reviewed synthetic Python code. Use a sandbox and inspect submitted code before grading. YAML contracts require Mike Farah yq v4. A change-screening pass only establishes that a target changed. Manual review covers engineering correctness, actual commands and authority.
 
 ```shell
