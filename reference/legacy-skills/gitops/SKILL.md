@@ -25,7 +25,7 @@ A push or merge to a watched ref can deploy automatically, including preview bra
 
 ## Verify and hand off
 
-Render the effective target configuration with the existing tools and input order; validate schemas/policies and compare changed/unchanged environments. Check the actual rendered image digest and controller source mapping, not only a source string. Record missing dependencies, secret inputs or CRD schemas as coverage limits. Use [verification evidence](../../guides/verification.md): static passing output is not proof of convergence.
+Render the effective target configuration with the existing tools and input order; validate schemas/policies and compare changed/unchanged environments. Check the actual rendered image digest and controller source mapping, not only a source string. Record missing dependencies, secret inputs or CRD schemas as coverage limits. Use [verification evidence](../../legacy-guides/verification.md): static passing output is not proof of convergence.
 
 With authorized read-only access, correlate desired Git revision and image digest with controller observed revision, conditions, workload health and live image identity. Synced/Ready signals have controller-specific meaning; investigate drift without disabling its detection. Otherwise supply explicit operator checks and mark environment evidence unverified.
 

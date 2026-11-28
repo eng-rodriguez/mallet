@@ -10,7 +10,7 @@ Inspect existing triggers, stacks, check commands, release ownership and artifac
 
 Validate changed path filters against representative source, lockfile, check-script and deployment changes. Render/validate changed Kubernetes configuration separately from image scanning, using [stack-kubernetes](../stack-kubernetes/SKILL.md). Match checks to actual artifacts; document what a skipped job means.
 
-Credentialed planning executes repository code: same-repository PR origin alone is not approval. Prefer credential-free PR checks and the project's trusted lane for cloud/state access. Verify the target revision's required checks and existing environment protections before enabling delivery; report prerequisites without changing owner-managed settings. Use [verification evidence](../../guides/verification.md) to distinguish lint from actual workflow behavior.
+Credentialed planning executes repository code: same-repository PR origin alone is not approval. Prefer credential-free PR checks and the project's trusted lane for cloud/state access. Verify the target revision's required checks and existing environment protections before enabling delivery; report prerequisites without changing owner-managed settings. Use [verification evidence](../../legacy-guides/verification.md) to distinguish lint from actual workflow behavior.
 
 ## Pipeline rules
 1. Every third-party action is pinned to a full commit SHA with a version comment. Never a tag or branch.

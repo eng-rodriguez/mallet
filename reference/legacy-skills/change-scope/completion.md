@@ -24,7 +24,7 @@ High risk requires explicit manual verification results before publication, plus
 
 Record location, evidence, scope and impact for each finding. For deferred vulnerabilities also record an owner/follow-up, or plainly say that ownership is unresolved. Do not open tickets or contact owners automatically.
 
-Follow [author identity and writing voice](../../guides/authorship.md) when drafting artifacts and before committing or publishing.
+Follow [author identity and writing voice](../../legacy-guides/authorship.md) when drafting artifacts and before committing or publishing.
 
 ## Verification and handoff
 

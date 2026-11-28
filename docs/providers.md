@@ -1,0 +1,27 @@
+# Provider integration
+
+| Surface | Repository instructions | Mallet skill location | Evidence |
+|---|---|---|---|
+| Copilot Chat in VS Code agent mode | `AGENTS.md` | `.github/skills` | User reported discovery and discount smoke test |
+| GitHub Copilot app, local repository | App repository settings are documented. Verify whether the session picks up `AGENTS.md` before adding guidance there. | `.github/skills` | App session pending |
+| GitHub Copilot CLI | `AGENTS.md` | `.github/skills` | Native skill listing passed |
+| Claude Code in VS Code | `CLAUDE.md` | `.claude/skills` | User reported discovery and discount smoke test. Bundled engine listing passed separately. |
+| Claude Desktop, local Code session | `CLAUDE.md` | `.claude/skills` | App installed. Code session pending. |
+| Codex, local repository | `AGENTS.md` | `.agents/skills` | App-server skill listing passed. Authenticated client behavior pending. |
+
+Sources for the paths and session setup are [GitHub agent skills](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills), [VS Code instructions](https://code.visualstudio.com/docs/agents/guides/customize-copilot-guide), [Copilot app customization](https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app), [Claude Code skills](https://code.claude.com/docs/en/skills), [Claude Code desktop](https://code.claude.com/docs/en/desktop), [Codex skills](https://learn.chatgpt.com/docs/build-skills) and [Codex instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
+
+## Install and check discovery
+
+Use the repository root, or the folder you will open for a synthetic local project. Install with `--provider copilot`, `--provider claude` or `--provider codex`. The default `both` installs Copilot and Claude. Start a fresh session rooted there. Keep installs project-local so managed policy and personal configuration can be checked independently.
+
+- **Copilot VS Code:** Use Agent mode. In Chat Customizations or the slash picker, verify the names and origins of the nine skills. Check instruction references in a representative response.
+- **Copilot App:** Open a local repository session and look under Customize → Skills. If repository instructions are absent, merge the shared guidance into the selected repository's Instructions setting after reviewing existing text. Check injection in a fresh session before treating this path as validated.
+- **Claude VS Code and Desktop:** Open the same folder in a fresh Claude Code session. Desktop uses the Code tab and a local session. Check the slash picker and verify guidance with a representative task.
+- **Codex:** The installer projects shared instructions to `AGENTS.md` and all nine skills to `.agents/skills`. Verify the skill picker or query `skills/list` on the local app server with the disposable repository as the working directory. An app-server listing exercises the loader without requiring an authenticated model turn.
+
+Copilot can also discover the Claude and Codex skill directories. In the installed CLI build, the default mixed projection listed one copy of each skill from `.github/skills`. Scope and precedence can vary by client. Inspect skill origins and effective instructions when combining projections or existing customizations. Keep duplicate names and overlapping instructions under review.
+
+## Model routing
+
+Choose the latest approved model available in the tier appropriate to the task. Use an economical model for bounded edits and evidence-based drafts, a standard engineering model for implementation and review, and an advanced model when ambiguity, risk or repeated failure warrants it. Record the resolved model and any fallback. Use the active account's native billing to track spend.
