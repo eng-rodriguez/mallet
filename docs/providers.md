@@ -11,7 +11,13 @@
 
 Sources for the paths and session setup are [GitHub agent skills](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills), [VS Code instructions](https://code.visualstudio.com/docs/agents/guides/customize-copilot-guide), [Copilot app customization](https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app), [Claude Code skills](https://code.claude.com/docs/en/skills), [Claude Code desktop](https://code.claude.com/docs/en/desktop), [Codex skills](https://learn.chatgpt.com/docs/build-skills) and [Codex instructions](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
 
-## Install and check discovery
+## Plugin
+
+The shared legacy plugin manifest and local marketplace expose the nine skills to Claude Code and Copilot. Isolated local marketplace registration and installation succeeded in Claude Code 2.1.332 and Copilot CLI 1.0.116. The Copilot CLI plugin loader listed nine skills and Claude's validator listed nine namespaced skills. Authenticated model behavior and VS Code plugin installation have not been observed. User configuration was not changed by these isolated checks.
+
+Plugin skills load when selected or deemed relevant. They do not automatically inject `core/instructions.md`. Merge those instructions into the client or project instructions for standing guidance, including commit identity and message format. The delivery skill repeats the commit rule when that skill is loaded.
+
+## Project-local install and discovery
 
 Use the repository root, or the folder you will open for a synthetic local project. Install with `--provider copilot`, `--provider claude` or `--provider codex`. The default `both` installs Copilot and Claude. Start a fresh session rooted there. Keep installs project-local so managed policy and personal configuration can be checked independently.
 

@@ -4,6 +4,7 @@ Mallet is a provider-neutral instruction and skill package. It has no hosted ser
 
 ## Components
 
+- `.claude-plugin/plugin.json`: shared Claude Code and Copilot legacy plugin manifest exposing the skills.
 - `core/instructions.md`: universal working behavior.
 - `core/skills/*/SKILL.md`: bounded task capabilities.
 - `scripts/install.py`: provider-native projection and safe update behavior.

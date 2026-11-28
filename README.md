@@ -4,7 +4,16 @@ Mallet is a lightweight, reusable software engineering factory for GitHub Copilo
 
 ## Use
 
-Run `python3 scripts/install.py /path/to/project` to install project-local instructions and skills. Review the resulting files before use. The installer refuses to overwrite existing instructions or skills. Use `--check` to preview conflicts. The default installs Copilot and Claude. Use `--provider codex` for the Codex projection. See the [provider matrix](docs/providers.md) for client-specific evidence.
+Mallet is available as a local plugin for Claude Code and GitHub Copilot. Register this checkout as a marketplace and install `mallet@mallet-local` in the client. In Claude Code, run these commands in the session:
+
+```text
+/plugin marketplace add /Users/josue/Developer/repos/personal/mallet
+/plugin install mallet@mallet-local
+```
+
+In Copilot VS Code, use **Chat: Install Plugin from Source** and select the Mallet folder. Copilot CLI also supports `copilot plugin marketplace add /path/to/mallet` followed by `copilot plugin install mallet@mallet-local`. Start a new session after installation. Local marketplace installations read this checkout. The client may cache other installation sources and require an update or reinstall.
+
+The plugin makes skills available on demand. Clients decide when to load them. The delivery skill includes the commit convention, but it is not an always-on rule. For standing guidance, merge [core instructions](core/instructions.md) into your existing client or project instructions. The optional `python3 scripts/install.py /path/to/project` command creates project-local instruction and skill snapshots and refuses conflicts. The default targets Copilot and Claude. Use `--provider codex` for Codex.
 
 Ask for a code review, paste a Jira ticket, or request a change. For larger work, ask for a delivery plan. For Jira updates, request a concise draft and review it before posting. Model selection follows the client and account settings.
 

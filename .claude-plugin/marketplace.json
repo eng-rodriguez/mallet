@@ -1,0 +1,8 @@
+{
+  "name": "mallet-local",
+  "description": "Mallet engineering skills",
+  "owner": {"name": "Josue Rodriguez"},
+  "plugins": [
+    {"name": "mallet", "source": "./", "description": "Reusable software engineering skills"}
+  ]
+}

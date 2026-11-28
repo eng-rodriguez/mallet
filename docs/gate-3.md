@@ -23,6 +23,10 @@ The discovery probes used isolated client configuration and sent no model prompt
 
 A later Claude Code reply reported four passing tests in a different folder where the calculation already worked. The prepared pilot was checked locally and still contained the bug. The reply did not establish Desktop discovery or completion of the pilot. See the [evaluation record](../evals/local-evidence.md).
 
+## Plugin packaging
+
+The shared local marketplace and plugin installed successfully in isolated Claude Code 2.1.332 and Copilot CLI 1.0.116 configurations. Claude's validator and Copilot's local plugin loader each reported nine skills. These checks used no authenticated model task. The plugin does not automatically apply the shared standing instructions. See [provider integration](providers.md).
+
 ## Checks and limits
 
 - `bash scripts/check.sh` passed 18 tests, including update protection, Codex projection, rollback after a failed manifest write, scenario grading and preservation.
