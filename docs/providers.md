@@ -30,4 +30,6 @@ Copilot can also discover the Claude and Codex skill directories. In the install
 
 ## Model routing
 
-Choose the latest approved model available in the tier appropriate to the task. Use an economical model for bounded edits and evidence-based drafts, a standard engineering model for implementation and review, and an advanced model when ambiguity, risk or repeated failure warrants it. Record the resolved model and any fallback. Use the active account's native billing to track spend.
+For professional work, plan within the $1,500 monthly AI budget. Prefer an available, approved Haiku model for suitable bounded work and Sonnet for typical engineering. Use Opus or Fable when complexity, demonstrated difficulty or material risk warrants it. Select the latest approved available model within the appropriate tier, taking account of actual provider pricing and plan. Keep context focused, avoid unnecessary delegation and use deterministic checks. Record the resolved model and any fallback when evaluating usage.
+
+Model routing is guidance. The client and account control model selection and billing, and the plugin does not automatically load the shared instructions for every request or enforce the budget. Use native usage and budget controls where available. Keep personal subscriptions and professional usage separate.

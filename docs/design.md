@@ -4,7 +4,7 @@ Mallet keeps shared principles and task skills in `core/`. The installer copies 
 
 The project profile is optional and may be referenced by project instructions. Professional and personal profiles belong in their respective environments. Do not commit secrets or proprietary project knowledge to the shared factory. Review copied material and organization policy before distribution.
 
-Select the latest approved available model for each capability tier in the client. Start with an economical model for straightforward tasks, use a capable engineering model for implementation and reviews, and escalate for material risk, ambiguity or repeated verified failure. Verify model availability and resolved versions per client. A prompt cannot enforce this selection.
+Select the latest approved available model for each capability tier in the client. Prefer Haiku for suitable bounded work and Sonnet for typical engineering when available and approved. Use Opus or Fable for material risk, complexity or repeated verified failure. Verify model availability and resolved versions per client. A prompt cannot enforce this selection.
 
 For professional use, account for subscriptions and any other in-scope costs within the $1,500 monthly ceiling. Configure provider budgets and hard stops where authorized and available. For personal use, account for the user's Claude and Codex subscriptions and additional usage separately. Use provider billing reports for actual charges; task-level estimates may be unavailable. This repository does not enforce budgets or collect telemetry.
 
