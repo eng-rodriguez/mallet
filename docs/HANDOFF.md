@@ -1,5 +1,7 @@
 # Mallet implementation handoff
 
+This handoff records the original plan. The owner authorized removal of the old local checkout on December 1, 2026. See [migration](migration.md) for current status.
+
 ## Objective and approvals
 
 Build Mallet, a simple, reusable, cost-conscious software factory supporting GitHub Copilot app and VS Code, and Claude Code desktop and VS Code. The existing factory is at `/Users/josue/Developer/tmp/software-factory` and must be preserved as a reference until validation and explicit decommissioning authorization.

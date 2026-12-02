@@ -45,4 +45,4 @@ The plugin now includes a model-selection skill and focused technical references
 - Exercise permitted reads and observed access denials in an approved nonproduction environment. Capture representative authorized mutations only in an approved target. Confirm the project's delivery owner, organization policy and rollout/recovery process before activating any legacy automation.
 - Run paired legacy and Mallet trials for ticket intake, closing notes, code review and representative engineering, CI and platform work. Review actions and record tool calls, tokens, elapsed time and native billing where available. Quality, performance and savings comparisons are currently unavailable.
 
-The existing factory stayed in place and the source checkout remained clean. Mallet changes are local.
+At the November 28 review, the existing factory checkout was clean. The owner authorized its local removal on December 1, 2026. See [migration](migration.md) for the remote status.

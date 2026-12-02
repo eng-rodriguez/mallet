@@ -4,14 +4,14 @@ Gate 3 is not complete until the replacement has live-client evidence and this r
 
 ## Migration sequence
 
-1. Preserve the existing factory at `/Users/josue/Developer/tmp/software-factory`.
+1. Use the retained `reference/` material to review legacy capabilities.
 2. Review the [legacy reference audit](reference-review.md) and applicable project policy.
 3. Install Mallet into a disposable project and run `--check`.
 4. Review conflicts before manual integration.
 5. Use provider-native locations and no unsupported hook, MCP or model configuration.
 6. Run deterministic fixtures and live representative client sessions.
 7. Record migration evidence, actual client versions and unavailable measurements.
-8. Require separate authorization before decommissioning the old factory.
+8. Record the outcome of any remaining remote repository cleanup separately.
 
 ## Installation and update
 
@@ -42,8 +42,8 @@ Use `--provider copilot`, `--provider claude`, or `--provider codex` when only o
 
 Stop using the Mallet projection and restore project instructions and provider skill directories from the reviewed pre-migration state or Git. `.mallet/install.json` is evidence of targets managed by Mallet but is not an automatic backup. Remove only Mallet-owned targets after review; do not use broad deletion when project files may have been customized.
 
-If an update conflict occurs, leave the target unchanged and manually merge the current Mallet source. The existing software-factory remains available as a reference throughout validation.
+If an update conflict occurs, leave the target unchanged and manually merge the current Mallet source. The reviewed legacy skills, guides and templates remain under `reference/`.
 
 ## Decommissioning
 
-Gate 4 requires explicit authorization. Until then, preserve the old factory unchanged. No branch deletion, repository archival or removal of its local checkout is authorized by Gate 3.
+On December 1, 2026, the owner authorized cleanup and the local checkout at `/Users/josue/Developer/tmp/software-factory` was removed. Before removal it was clean and had no commits outside its recorded remote branches. GitHub could not resolve `eng-rodriguez/software-factory` through the active account, so the remote repository status is unknown. No GitHub repository was deleted or archived.
