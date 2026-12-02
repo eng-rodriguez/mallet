@@ -40,12 +40,15 @@ def build_entries(project, provider):
     for skill in sorted((ROOT / "core/skills").iterdir()):
         if not skill.is_dir():
             continue
-        if provider in ("both", "copilot"):
-            entries.append((skill / "SKILL.md", project / ".github/skills" / skill.name / "SKILL.md"))
-        if provider in ("both", "claude"):
-            entries.append((skill / "SKILL.md", project / ".claude/skills" / skill.name / "SKILL.md"))
-        if provider == "codex":
-            entries.append((skill / "SKILL.md", project / ".agents/skills" / skill.name / "SKILL.md"))
+        files = sorted(path for path in skill.rglob("*") if path.is_file())
+        for source in files:
+            relative = source.relative_to(skill)
+            if provider in ("both", "copilot"):
+                entries.append((source, project / ".github/skills" / skill.name / relative))
+            if provider in ("both", "claude"):
+                entries.append((source, project / ".claude/skills" / skill.name / relative))
+            if provider == "codex":
+                entries.append((source, project / ".agents/skills" / skill.name / relative))
     return entries
 
 

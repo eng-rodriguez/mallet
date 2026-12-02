@@ -71,6 +71,18 @@ class InstallerTests(unittest.TestCase):
             self.assertIn(".github/skills/ticket/SKILL.md", data["targets"])
             self.assertFalse((root / "CLAUDE.md").exists())
 
+    def test_skill_references_are_installed_and_conflicts_are_preserved(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            installer.install(root, provider="codex")
+            reference = root / ".agents/skills/platform/references/terraform.md"
+            self.assertEqual(reference.read_bytes(),
+                             (ROOT / "core/skills/platform/references/terraform.md").read_bytes())
+            reference.write_text("local reference")
+            with self.assertRaisesRegex(ValueError, "terraform.md"):
+                installer.install(root, update=True, provider="codex")
+            self.assertEqual(reference.read_text(), "local reference")
+
     def test_update_refuses_unmanaged_and_deleted_targets(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

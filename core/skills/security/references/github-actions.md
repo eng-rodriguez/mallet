@@ -1,0 +1,3 @@
+# GitHub Actions
+
+Inspect existing workflows, triggers, path filters, permissions, deployment ownership and organization policy before changing CI. Pin third-party actions to reviewed full commit SHAs when project policy permits. Grant each job only required permissions and avoid persisting checkout credentials unnecessarily. Treat PR content, branch names and event fields as untrusted. Do not run untrusted PR code with privileged pull_request_target credentials. Preserve approved scanners, trusted cloud identity and deployment protections. Check artifact access, especially for sensitive Terraform plans. Avoid competing deployment workflows. Validate with existing tools and report unavailable checks.

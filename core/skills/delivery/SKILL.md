@@ -7,4 +7,4 @@ Establish scope, constraints, acceptance criteria and affected areas. Use a brie
 
 When authorized to commit, use a single-line Conventional Commits message. Verify that the Git author and committer match the user's approved identity. Omit AI identities and co-author trailers. If the identity cannot be verified, pause before committing.
 
-Prefer Haiku for suitable bounded tasks and Sonnet for typical engineering when available and approved. Use Opus or Fable when task complexity, demonstrated difficulty or material risk warrants it. Model selection and spending controls are owned by the client and account.
+Prefer Haiku for suitable bounded tasks and Sonnet for typical engineering when available and approved. Use Opus when task complexity, demonstrated difficulty or material risk warrants it. Model selection and spending controls are owned by the client and account.

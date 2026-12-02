@@ -1,0 +1,3 @@
+# Kubernetes, Helm and Kustomize
+
+Identify cluster distribution, deployment owner, namespaces, selectors, service accounts, secrets, storage and effective values. Preserve immutable fields and established delivery ownership. Review probes, resources, security context, network dependencies and persistent-data recovery against actual workload requirements. For Helm inspect ordered value sources, chart versions and controller overrides. Render affected environments and use available schema and policy checks. Report missing inputs and cluster evidence. Authorized read-only inspection follows runtime permissions and service policy. Mutations require authorization.

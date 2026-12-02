@@ -15,7 +15,7 @@ Sources for the paths and session setup are [GitHub agent skills](https://docs.g
 
 The shared legacy plugin manifest and local marketplace expose the nine skills to Claude Code and Copilot. Isolated local marketplace registration and installation succeeded in Claude Code 2.1.332 and Copilot CLI 1.0.116. The Copilot CLI plugin loader listed nine skills and Claude's validator listed nine namespaced skills. Authenticated model behavior and VS Code plugin installation have not been observed. User configuration was not changed by these isolated checks.
 
-Plugin skills load when selected or deemed relevant. They do not automatically inject `core/instructions.md`. Merge those instructions into the client or project instructions for standing guidance, including commit identity and message format. The delivery skill repeats the commit rule when that skill is loaded.
+Plugin skills load when selected or deemed relevant. They do not automatically inject `core/instructions.md`. The personal instruction installer writes dedicated Claude and Copilot files without changing existing instruction files. Claude reads unscoped rules at session startup. Copilot instructions with `applyTo: **` apply when matching files are in context; verify behavior for other requests and clients. Settings and managed policy can affect inclusion. Project-local instructions remain available via the project installer.
 
 ## Project-local install and discovery
 
@@ -30,6 +30,6 @@ Copilot can also discover the Claude and Codex skill directories. In the install
 
 ## Model routing
 
-For professional work, plan within the $1,500 monthly AI budget. Prefer an available, approved Haiku model for suitable bounded work and Sonnet for typical engineering. Use Opus or Fable when complexity, demonstrated difficulty or material risk warrants it. Select the latest approved available model within the appropriate tier, taking account of actual provider pricing and plan. Keep context focused, avoid unnecessary delegation and use deterministic checks. Record the resolved model and any fallback when evaluating usage.
+For professional work, plan within the $1,500 monthly AI budget. Prefer an available, approved Haiku model for suitable bounded work and Sonnet for typical engineering. Use Opus when complexity, demonstrated difficulty or material risk warrants it. Select the latest approved available model within the appropriate tier, taking account of actual provider pricing and plan. Keep context focused, avoid unnecessary delegation and use deterministic checks. Record the resolved model and any fallback when evaluating usage.
 
 Model routing is guidance. The client and account control model selection and billing, and the plugin does not automatically load the shared instructions for every request or enforce the budget. Use native usage and budget controls where available. Keep personal subscriptions and professional usage separate.

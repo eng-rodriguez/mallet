@@ -27,6 +27,10 @@ A later Claude Code reply reported four passing tests in a different folder wher
 
 The shared local marketplace and plugin installed successfully in isolated Claude Code 2.1.332 and Copilot CLI 1.0.116 configurations. Claude's validator and Copilot's local plugin loader each reported nine skills. These checks used no authenticated model task. The plugin does not automatically apply the shared standing instructions. See [provider integration](providers.md).
 
+## Plugin update
+
+The plugin now includes a model-selection skill and focused technical references. Copilot CLI discovered ten plugin skills and Claude's plugin validator passed. The personal instruction installer created separate Claude and Copilot user files; Copilot CLI listed its personal instruction source. Claude and VS Code have not been observed injecting these files in authenticated sessions. Copilot's file-scoped instruction may only apply when matching files are in context. The model-selection skill recommends a model; the main session's model is still selected by the client.
+
 ## Checks and limits
 
 - `bash scripts/check.sh` passed 18 tests, including update protection, Codex projection, rollback after a failed manifest write, scenario grading and preservation.
