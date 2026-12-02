@@ -10,4 +10,4 @@ Keep shared instructions and skills in `core/` and project them to provider-nati
 
 ## Consequences
 
-This minimizes duplication while accepting deliberate snapshot updates. Provider discovery and runtime behavior remain client-owned. Codex may use the AGENTS projection in a future adapter.
+This minimizes duplication while accepting deliberate snapshot updates. Provider discovery and runtime behavior remain client-owned. Codex uses an AGENTS and .agents/skills projection.
