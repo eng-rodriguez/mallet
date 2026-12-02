@@ -4,6 +4,8 @@ Mallet is a lightweight, reusable software engineering factory for GitHub Copilo
 
 ## Use
 
+For the desktop apps, see [install Mallet in the desktop apps](docs/install-apps.md).
+
 Mallet is available as a local plugin for Claude Code and GitHub Copilot. Register this checkout as a marketplace and install `mallet@mallet-local` in the client. In Claude Code, run these commands in the session:
 
 ```text
