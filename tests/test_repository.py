@@ -22,6 +22,16 @@ class RepositoryTests(unittest.TestCase):
                 self.assertRegex(fields["name"].strip(), r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
                 self.assertTrue(fields["description"].strip())
 
+    def test_five_visible_commands_and_unique_metadata(self):
+        visible = set()
+        for path in (ROOT / "core/skills").glob("*/SKILL.md"):
+            frontmatter = path.read_text().split("---", 2)[1]
+            fields = [line.split(":", 1)[0] for line in frontmatter.strip().splitlines() if ":" in line]
+            self.assertEqual(len(fields), len(set(fields)), path)
+            if "user-invocable: false" not in frontmatter:
+                visible.add(path.parent.name)
+        self.assertEqual(visible, {"delivery", "bugfix", "review", "ticket", "explain"})
+
     def test_json_and_scenarios_parse(self):
         json.loads((ROOT / "evals/scenarios.json").read_text())
         scenarios = json.loads((ROOT / "evals/scenarios.json").read_text())

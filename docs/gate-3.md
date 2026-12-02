@@ -31,6 +31,10 @@ The shared local marketplace and plugin installed successfully in isolated Claud
 
 The plugin now includes a model-selection skill and focused technical references. Copilot CLI discovered ten plugin skills and Claude's plugin validator passed. The personal instruction installer created separate Claude and Copilot user files; Copilot CLI listed its personal instruction source. Claude and VS Code have not been observed injecting these files in authenticated sessions. Copilot's file-scoped instruction may only apply when matching files are in context. The model-selection skill recommends a model; the main session's model is still selected by the client.
 
+## Current command discovery
+
+Claude Code 2.1.332 listed the five Mallet commands in an isolated plugin initialization after command consolidation. This checks discovery without an authenticated model task. Copilot user-facing command filtering has not been verified.
+
 ## Checks and limits
 
 - `bash scripts/check.sh` passed 18 tests, including update protection, Codex projection, rollback after a failed manifest write, scenario grading and preservation.

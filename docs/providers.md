@@ -13,7 +13,7 @@ Sources for the paths and session setup are [GitHub agent skills](https://docs.g
 
 ## Plugin
 
-The shared legacy plugin manifest and local marketplace expose ten skills to Claude Code and Copilot. Isolated local marketplace registration and installation succeeded in Claude Code 2.1.332 and Copilot CLI 1.0.116. The Copilot CLI plugin loader listed nine skills and Claude's validator listed nine namespaced skills. Authenticated model behavior and VS Code plugin installation have not been observed. User configuration was not changed by these isolated checks.
+The shared legacy plugin manifest and local marketplace expose five user-facing commands and additional task-specific guidance to Claude Code and Copilot. Isolated local marketplace registration and installation succeeded in Claude Code 2.1.332 and Copilot CLI 1.0.116. The Copilot CLI plugin loader listed nine skills and Claude's validator listed nine namespaced skills. Authenticated model behavior and VS Code plugin installation have not been observed. User configuration was not changed by these isolated checks.
 
 Plugin skills load when selected or deemed relevant. They do not automatically inject `core/instructions.md`. The personal instruction installer writes dedicated Claude and Copilot files without changing existing instruction files. Claude reads unscoped rules at session startup. Copilot instructions with `applyTo: **` apply when matching files are in context; verify behavior for other requests and clients. Settings and managed policy can affect inclusion. Project-local instructions remain available via the project installer.
 

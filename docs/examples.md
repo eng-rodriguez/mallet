@@ -2,26 +2,35 @@
 
 Open the project you want to work on and start a new Claude Code or Copilot chat. Ask in your own words. Mallet's skills may be selected by the client when relevant. In Claude Code you can also choose a skill explicitly with `/mallet:<skill>` followed by your request. Copilot's command picker and plugin support vary by client.
 
-## Everyday work
+## Choose a task
 
-| Skill | Example request |
-|---|---|
-| `/mallet:engineering` | Fix the inventory calculation so units reserved for an order are subtracted once from the available quantity for each medicine lot. Add the relevant tests and run the project's checks. |
-| `/mallet:delivery` | Implement the medicine lot search described in this ticket. Follow the existing API and UI patterns and verify the change. |
-| `/mallet:review` | Review my changes to the medicine lot expiration checks for correctness, security issues and missing tests. Give me findings with file and line references. |
-| `/mallet:ticket` | Here is a Jira ticket for a medicine lot recall search. Identify its acceptance criteria, implement the change and draft a short progress comment based on what you verified. |
-| `/mallet:closing-notes` | Draft closing notes for the medicine lot recall search for the product team. Include the actual checks and any outstanding work. |
-| `/mallet:pr-format` | Draft a pull request title and description for the lot traceability changes using this repository's template. Include the checks I ran. |
-| `/mallet:security` | Review this change to access permissions for medicine inventory and lot records. Identify authorization gaps and actionable security issues. |
-| `/mallet:platform` | Diagnose why the inventory service container cannot write to its data directory. Preserve non-root execution and run available local checks. |
-| `/mallet:gitops` | Prepare a production promotion of the inventory service staging image digest. Preserve the existing Flux delivery owner and explain the recovery path. |
-| `/mallet:model-selection` | Recommend Haiku, Sonnet or Opus for investigating a medicine lot reconciliation issue and briefly explain why. |
+| Command | Use it for | Example |
+|---|---|---|
+| `/mallet:delivery` | A medium or large feature | Implement the medicine lot recall search in this Jira ticket, following the existing API and UI patterns. |
+| `/mallet:bugfix` | A bug fix or small feature | Fix the lot inventory calculation so reserved units are subtracted once. Run the relevant tests. |
+| `/mallet:review` | Reviewing another developer's changes | Review this pull request's lot expiration checks. Report actionable findings with file and line references. |
+| `/mallet:ticket` | Jira comments and closing notes | Draft a closing comment for the recall search using the changes and checks we verified. |
+| `/mallet:explain` | Teammate questions and investigations | Investigate why the inventory service rejects a lot, then draft a clear explanation for my teammate. |
 
-For example, type `/mallet:review Review my medicine lot expiration changes`. For a Jira ticket, paste the ticket after your request. Check generated Jira, Teams and pull request drafts before posting.
+Paste a ticket or describe the task after the command. You can also ask in your own words. Mallet uses technical guidance for security, platform, GitOps and the project stack when relevant. Use a Mermaid diagram when it makes an explanation easier to follow.
+
+```mermaid
+flowchart TD
+    A[What do you need?] --> B[Medium or large feature]
+    A --> C[Bug fix or small feature]
+    A --> D[Review someone else's code]
+    A --> E[Jira comment or closing note]
+    A --> F[Question or investigation]
+    B --> G["/mallet:delivery"]
+    C --> H["/mallet:bugfix"]
+    D --> I["/mallet:review"]
+    E --> J["/mallet:ticket"]
+    F --> K["/mallet:explain"]
+```
 
 ## Choosing a model
 
-Select a model in the client before starting work. Haiku suits bounded tasks such as summaries and focused searches. Sonnet suits ordinary implementation, debugging and reviews. Opus is available for particularly complex or high-impact work. The model-selection skill gives a recommendation; it does not switch the main chat's model. The client and account control selection and billing.
+Select a model in the client before starting work. Haiku suits bounded tasks such as summaries and focused searches. Sonnet suits ordinary implementation, debugging and reviews. Opus is available for particularly complex or high-impact work. Ask Mallet for a recommendation when needed. It does not switch the main chat's model. The client and account control selection and billing.
 
 ## Useful requests without commands
 
