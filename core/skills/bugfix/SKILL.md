@@ -1,6 +1,8 @@
 ---
 name: bugfix
 description: Implement a bug fix or small feature from a description or ticket.
+user-invocable: false
+disable-model-invocation: true
 ---
 
 Identify the expected behavior and relevant acceptance criteria. Inspect the affected code, existing tests and user changes. Make a focused change that follows project conventions and preserves existing behavior outside the request. Validate the change with relevant project checks and report actual results and gaps. Use the engineering, platform, GitOps or security skills when applicable. Preserve existing delivery ownership and follow authorization and environment policy.

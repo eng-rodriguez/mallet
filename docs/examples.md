@@ -6,11 +6,11 @@ Open the project you want to work on and start a new Claude Code or Copilot chat
 
 | Command | Use it for | Example |
 |---|---|---|
-| `/mallet:delivery` | A medium or large feature | Implement the medicine lot recall search in this Jira ticket, following the existing API and UI patterns. |
-| `/mallet:bugfix` | A bug fix or small feature | Fix the lot inventory calculation so reserved units are subtracted once. Run the relevant tests. |
+| `/mallet:delivery` | A medium or large application or DevSecOps feature | Implement the medicine lot recall search in this Jira ticket, following the existing API and UI patterns. For DevSecOps, add the requested security checks to the inventory service CI while preserving its existing deployment workflow. |
+| `/mallet:small-change` | A bug fix or small feature | Fix the lot inventory calculation so reserved units are subtracted once. Run the relevant tests. |
 | `/mallet:review` | Reviewing another developer's changes | Review this pull request's lot expiration checks. Report actionable findings with file and line references. |
 | `/mallet:ticket` | Jira comments and closing notes | Draft a closing comment for the recall search using the changes and checks we verified. |
-| `/mallet:explain` | Teammate questions and investigations | Investigate why the inventory service rejects a lot, then draft a clear explanation for my teammate. |
+| `/mallet:investigate` | Teammate questions and investigations | Investigate why the inventory service rejects a lot, then draft a clear explanation for my teammate. |
 
 Paste a ticket or describe the task after the command. You can also ask in your own words. Mallet uses technical guidance for security, platform, GitOps and the project stack when relevant. Use a Mermaid diagram when it makes an explanation easier to follow.
 
@@ -22,10 +22,10 @@ flowchart TD
     A --> E[Jira comment or closing note]
     A --> F[Question or investigation]
     B --> G["/mallet:delivery"]
-    C --> H["/mallet:bugfix"]
+    C --> H["/mallet:small-change"]
     D --> I["/mallet:review"]
     E --> J["/mallet:ticket"]
-    F --> K["/mallet:explain"]
+    F --> K["/mallet:investigate"]
 ```
 
 ## Choosing a model

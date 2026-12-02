@@ -30,7 +30,7 @@ class RepositoryTests(unittest.TestCase):
             self.assertEqual(len(fields), len(set(fields)), path)
             if "user-invocable: false" not in frontmatter:
                 visible.add(path.parent.name)
-        self.assertEqual(visible, {"delivery", "bugfix", "review", "ticket", "explain"})
+        self.assertEqual(visible, {"delivery", "small-change", "review", "ticket", "investigate"})
 
     def test_json_and_scenarios_parse(self):
         json.loads((ROOT / "evals/scenarios.json").read_text())
