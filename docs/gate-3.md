@@ -2,7 +2,7 @@
 
 ## Decision
 
-**Ready for everyday VS Code use. Gate 3 remains open for broader migration.** The user deferred scripted desktop smoke tests. Local projection, update safety, deterministic checks and rollback were exercised on November 28, 2026. Live client behavior, project-specific authorization and comparable baseline/replacement trials remain incomplete. Gate 4 requires separate explicit authorization.
+**Ready for everyday VS Code use. Gate 3 remains open for broader migration.** The user deferred scripted desktop smoke tests. Local projection, update safety, deterministic checks and rollback were exercised on November 28, 2026. Live client behavior, project-specific authorization and comparable baseline/replacement trials remain incomplete. The owner authorized local cleanup on December 1, 2026.
 
 ## Reported VS Code smoke test
 
